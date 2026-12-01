@@ -5,7 +5,7 @@ set -eu
 BASE_DIR=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
 SOURCE_DIR="$BASE_DIR/optimised"
 OUTPUT="$BASE_DIR/data/optimised.json"
-CORE_DATA="$BASE_DIR/data/core.json"
+ROUX_CORES=${ROUX_ROOT:-$BASE_DIR/../roux}/files/libretro
 
 SETTINGS='["rotate","fps_limit","frame_delay_ms","run_ahead","gpu_hard_sync","game_renderer","audio_latency_profile","audio_period_frames","audio_rate_control","sample_rate","content_precache"]'
 OPTION_DENY='shader|overlay|filter|palette|bezel|border|crosshair|gamma|brightness|contrast|saturation|colou?r_?correct|language'
@@ -29,7 +29,10 @@ command -v jq >/dev/null 2>&1 || {
 	exit 1
 }
 
-KNOWN_CORES=$(jq -c '[.[] | .output? // empty | if type == "array" then .[] else . end | strings | sub("_libretro\\.so$"; "")]' "$CORE_DATA")
+KNOWN_CORES=
+if [ -d "$ROUX_CORES" ]; then
+	KNOWN_CORES=$(jq -cs '[.[].outputs[] | select(endswith(".so")) | sub("_libretro\\.so$"; "")]' "$ROUX_CORES"/*/manifest.json)
+fi
 FAILED=0
 COUNT=0
 LIST=$(mktemp)
@@ -93,9 +96,9 @@ for FILE in "$SOURCE_DIR"/*/*.json; do
 		continue
 	fi
 
-	jq -r '.cores | keys[]' "$FILE" | while IFS= read -r CORE; do
+	[ -z "$KNOWN_CORES" ] || jq -r '.cores | keys[]' "$FILE" | while IFS= read -r CORE; do
 		printf '%s' "$KNOWN_CORES" | jq -e --arg c "$CORE" 'index($c) != null' >/dev/null ||
-			printf 'NOTE\t%s\n\tCore %s is not built by this repository, check it matches the core file name\n' "$FILE" "$CORE" >&2
+			printf 'NOTE\t%s\n\tCore %s is not built by Roux, check it matches the core file name\n' "$FILE" "$CORE" >&2
 	done
 
 	if grep -qx "$HASH" "$LIST"; then
