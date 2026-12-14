@@ -492,37 +492,37 @@
   {
     "name": "LCD Grid",
     "author": "antiKk",
-    "url": "https://raw.githubusercontent.com/antiKk/pickles-shaders/refs/heads/main/lcd-grid.frag",
-    "version": "3",
-    "sha256": "5a29f534be4e664f136afa9ddf1d5df1cfda2d526120ed93ef20357640b506b5"
+    "url": "https://raw.githubusercontent.com/antiKk/pickles-shaders/refs/heads/main/lcd_grid.frag",
+    "version": "4",
+    "sha256": "1391e3e6be613fbdec27c7ce5e5afef177b8f3df644c78ed4b85d0c8280f11a5"
   },
   {
     "name": "Pixel Cover Interpolation",
     "author": "antiKk",
     "url": "https://raw.githubusercontent.com/antiKk/pickles-shaders/refs/heads/main/pixel_cover_interpolation.frag",
-    "version": "3",
-    "sha256": "26368fdd83e2a61832b746cef142a0007b8161af84038412f16be2bed4c9d79d"
+    "version": "4",
+    "sha256": "04eae5aab0721a436f109f4c006ef5a163f8bcd04fbb717a36dcc83830b8f0e0"
   },
   {
-    "name": "Pixel Cover Interpolation + Grid",
+    "name": "Pixel Cover Interpolation + LCD Grid",
     "author": "antiKk",
     "url": "https://raw.githubusercontent.com/antiKk/pickles-shaders/refs/heads/main/pixel_cover_interpolation_grid.frag",
-    "version": "1",
-    "sha256": "4435f54f07e4e93835fedbe4e9c1532d01befaa3f2fe257b0e09784715530444"
+    "version": "2",
+    "sha256": "1c0cf9cb9a29c309c012263aca4cfa91249de0d44e7da6344a371d740956cbdf"
   },
   {
     "name": "ChromaGrid",
     "author": "antiKk",
     "url": "https://raw.githubusercontent.com/antiKk/pickles-shaders/refs/heads/main/chromagrid.frag",
-    "version": "2",
-    "sha256": "f22526256fe2699003bbf54332c209a7fddca1d04a75d078a375bdaf0b596368"
+    "version": "3",
+    "sha256": "e6409ad747c5b476c6eaee867dcee4705436a2bb60c1054cbafff6731960ba15"
   },
   {
     "name": "Pixel Cover + ChromaGrid",
     "author": "antiKk",
     "url": "https://raw.githubusercontent.com/antiKk/pickles-shaders/refs/heads/main/pixel_cover_chromagrid.frag",
-    "version": "2",
-    "sha256": "fb0774261c90b38bb47f6c4b40cd60abbfe8b1cc960b1e17c90b5ce1b20356d4"
+    "version": "3",
+    "sha256": "8a7c773ca30e3069e30bb1c2dc9a330626e2d67b5f0779b0a3e66f473ae52425"
   },
   {
     "name": "bagel-CRT-mini",
