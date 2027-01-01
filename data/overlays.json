@@ -1,5 +1,56 @@
 [
   {
+    "name": "3DO Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/3do-bezel.png",
+        "sha256": "737931daf7750ac804bb336119902f204eb795d474d7f90b3b06d6b358be257c"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/3do-bezel.png",
+        "sha256": "b28a5296635ccf994896157246a2c6d543bd74eb09ff97fe7107640a697d1e21"
+      }
+    ]
+  },
+  {
+    "name": "Amiga Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/amiga-bezel.png",
+        "sha256": "db5fb38fd22d1cc1930465287278fd623daf98b7fecf4f5ed89fdf25f17a988e"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/amiga-bezel.png",
+        "sha256": "c37aed60b8516ac9fbe88a573a32dabf49f8617208d0d75eee6a51c0b5ca39ef"
+      }
+    ]
+  },
+  {
+    "name": "Amstrad CPC Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/amstrad-cpc-bezel.png",
+        "sha256": "87fb1e332015b34a40734832735b03bdcabb07eb27efc3b1feedcc5ea7097edb"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/amstrad-cpc-bezel.png",
+        "sha256": "6deb72cc0f46313659bb18acf18e158cdd51eb5d07192827acfd0beb66a24911"
+      }
+    ]
+  },
+  {
     "name": "Aperture Grille",
     "author": "MustardOS",
     "version": "1",
@@ -33,6 +84,176 @@
         "resolution": "1920x1080",
         "url": "https://raw.githubusercontent.com/MustardOS/extra/refs/heads/main/overlay/1920x1080/aperture-grille.png",
         "sha256": "21479ad30bcde030d27b9baf557020fc04a38698499fff1fe14c13e479241737"
+      }
+    ]
+  },
+  {
+    "name": "Arcade Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/arcade-bezel.png",
+        "sha256": "8261f3a4c8e0b2d67e0487f1d48166d3b5bc079e572e2bb68b54717d617a5d4c"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/arcade-bezel.png",
+        "sha256": "a47ba75c48310b1fe4be6157196bd74284f5ccc9d5263bd6cb2b1b49de8b9947"
+      }
+    ]
+  },
+  {
+    "name": "Arcade Vertical Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/arcade-vertical-bezel.png",
+        "sha256": "66234b834629baeaa56a191d54889a3a9f1fa475b609af72eb8626b417c80bff"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/arcade-vertical-bezel.png",
+        "sha256": "d1422271de9a50a301625de2b74fc4e30236571136f13fdee2298c44fc07d64f"
+      }
+    ]
+  },
+  {
+    "name": "Atari 2600 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/atari-2600-bezel.png",
+        "sha256": "057a28aa0ee545038d2a0aad98d9537ea38b5897c7bc52d6a498515b7c4b6191"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/atari-2600-bezel.png",
+        "sha256": "3a105c8004b67fae88b76898eee909ff463533b80b05aa303502f2e91452792d"
+      }
+    ]
+  },
+  {
+    "name": "Atari 5200 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/atari-5200-bezel.png",
+        "sha256": "fdc5413186060c042e317efcf115f823f9a4f8d90efef29b5be3169b281fe859"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/atari-5200-bezel.png",
+        "sha256": "cef2b3fd40659c64a0ddda879b696fd71d1537f16d2cca074f651e21f96a7612"
+      }
+    ]
+  },
+  {
+    "name": "Atari 7800 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/atari-7800-bezel.png",
+        "sha256": "32e600120a651238681ed9f906866786d868bf6eb06f6df37462d7f15d76e843"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/atari-7800-bezel.png",
+        "sha256": "fada94a8a4feb7875751507818381a3eddf3e1ab8bc69b1d2a212c33fcf3d3ce"
+      }
+    ]
+  },
+  {
+    "name": "Atari Jaguar Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/atari-jaguar-bezel.png",
+        "sha256": "380e1436e54318ac8597d99153bfdb3a729ec7d647ff9c00e2e653b0cba1dcaa"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/atari-jaguar-bezel.png",
+        "sha256": "1747e48f921e56fa6ea23e498f218e54fa33ce23f4401dff28c76620a35a0f11"
+      }
+    ]
+  },
+  {
+    "name": "Atari Lynx Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/atari-lynx-bezel.png",
+        "sha256": "a1b0230d00625009b55d8cde0fa4ec47183ef8987be28b93ea9870fdd763920b"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/atari-lynx-bezel.png",
+        "sha256": "b8fff60dd12461b8be608e1c5265eb65a80e56e334aae1421868d5fdd4d7a46d"
+      }
+    ]
+  },
+  {
+    "name": "Atari ST Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/atari-st-bezel.png",
+        "sha256": "cb6589129ee0cc32615aae5f8693e187e16d51597e5a1938a7e4afb9e290a74d"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/atari-st-bezel.png",
+        "sha256": "0d7525a84ba9ca2f75d21193aa5c65f904b857e153dfc4e67f3761348698df4f"
+      }
+    ]
+  },
+  {
+    "name": "ColecoVision Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/colecovision-bezel.png",
+        "sha256": "1bc5338a73813ab50f4cfba57287323b7caf1e88d1c0ac9e9c3ffad30bb0812c"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/colecovision-bezel.png",
+        "sha256": "06e9c8fce7b6c60b3df018806fd43d2cc2f80e984cd8e450250f773907138dc9"
+      }
+    ]
+  },
+  {
+    "name": "Commodore 64 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/commodore-64-bezel.png",
+        "sha256": "e7827ae686297f3f3da24ec87ae839a8e4feb87ddd51f485bb543a18fbc66a84"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/commodore-64-bezel.png",
+        "sha256": "4115891f76015fe14bcd26a87b1421cb6298278e84ed5529a3f2f4662fa1df44"
       }
     ]
   },
@@ -74,6 +295,23 @@
     ]
   },
   {
+    "name": "DOS Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/dos-bezel.png",
+        "sha256": "613bc1d55c86c59401cb325d4ed6f5584ece2ec20dc2d1c878f836ab10b85d02"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/dos-bezel.png",
+        "sha256": "8d2b559cfc10b595173d02bb37aac188dbdf267295cb4dbe0fa7a48c68294b30"
+      }
+    ]
+  },
+  {
     "name": "Dot Matrix",
     "author": "MustardOS",
     "version": "1",
@@ -107,6 +345,103 @@
         "resolution": "1920x1080",
         "url": "https://raw.githubusercontent.com/MustardOS/extra/refs/heads/main/overlay/1920x1080/dot-matrix.png",
         "sha256": "7d9fd132409b19cbb73bd5b9a2a42ea5ede6816ff7ec66ffe859d5dd9d70c3ab"
+      }
+    ]
+  },
+  {
+    "name": "Dreamcast Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/dreamcast-bezel.png",
+        "sha256": "3d4f10feced543fe06830c6f7242b149746a6440c50d9d753b9549685d7dade4"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/dreamcast-bezel.png",
+        "sha256": "cc5c08f66a2b98e032d42c173f4a1226d450c8f75f6c9503a3f8a11af9461620"
+      }
+    ]
+  },
+  {
+    "name": "Famicom Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/famicom-bezel.png",
+        "sha256": "5f909ddda4cc087856f4491576373198e6a4981a549e1548e4a286a4314127e0"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/famicom-bezel.png",
+        "sha256": "f64c0e50214f431da4ec5e280489fbf6009fa6336ac90e6e056381a28e4407f0"
+      }
+    ]
+  },
+  {
+    "name": "Game Boy Advance Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/game-boy-advance-bezel.png",
+        "sha256": "e8fec7eaabb93c35e1d1bb1e730c80c6b096e83e1903cbf51204f14fc9a4d060"
+      }
+    ]
+  },
+  {
+    "name": "Game Boy Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/game-boy-bezel.png",
+        "sha256": "eb0ee891671c84c84abe5f383a19cc1490a3135475a110c5b44f2d7f9355d5c6"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/game-boy-bezel.png",
+        "sha256": "8bade599a3f76c121073ff0e0a079067f99494ce4faab74fbec1924ef836e39a"
+      }
+    ]
+  },
+  {
+    "name": "Game Boy Color Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/game-boy-color-bezel.png",
+        "sha256": "793ffd8219565f4f3689d46b3498490893bbefe46a9408382c76ee89b01ff54b"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/game-boy-color-bezel.png",
+        "sha256": "82b5b001fd098f3f02a311b51ed58e1e1aa3e39d16da66a87b6c1dcd08f16c44"
+      }
+    ]
+  },
+  {
+    "name": "Game Gear Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/game-gear-bezel.png",
+        "sha256": "206296cf8ce8f7871b5849b741cd3c00e6cf970eb279a4b0f8745fbf450a29c2"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/game-gear-bezel.png",
+        "sha256": "6afb607a4be46e5d87a5c5dc5c1961d4cf4083da211ae380fd590350ed168efa"
       }
     ]
   },
@@ -226,6 +561,23 @@
     ]
   },
   {
+    "name": "Intellivision Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/intellivision-bezel.png",
+        "sha256": "1825f6a276f250e771f452e1decdc01e35ee4314534b3b6419902ced3286a47a"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/intellivision-bezel.png",
+        "sha256": "631d1af73e8668e1970193564e702ade7b186941e5b8853655c7c78cbc20cac8"
+      }
+    ]
+  },
+  {
     "name": "LCD Grid",
     "author": "MustardOS",
     "version": "1",
@@ -263,6 +615,388 @@
     ]
   },
   {
+    "name": "Master System Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/master-system-bezel.png",
+        "sha256": "b809cedb0675248ee2bf152569d26614b7c927f0966aef646cc7366352f47168"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/master-system-bezel.png",
+        "sha256": "4717f6f9edeb3aa572b37512a21e49fbb8302261a68d27808df561a4b59a672c"
+      }
+    ]
+  },
+  {
+    "name": "Mega CD Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/mega-cd-bezel.png",
+        "sha256": "f2769b815e8249117a9b6c356cd6292a7cf673d60c236ecdac9b71b945b0bd65"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/mega-cd-bezel.png",
+        "sha256": "935171de52bfce957bede0e51befc0fe3d5a68878155f055fdddd0873d15aadd"
+      }
+    ]
+  },
+  {
+    "name": "Mega Drive Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/mega-drive-bezel.png",
+        "sha256": "97e31b8c22e5ca62fff2f926493d4c1f654395c1ee1b373a3dc8b2e5ada8185c"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/mega-drive-bezel.png",
+        "sha256": "c4f1a06bc8595ad2a0958d1835bfc03045c9a3a89713de4e1b7e4d6b0ae0f5f0"
+      }
+    ]
+  },
+  {
+    "name": "MSX Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/msx-bezel.png",
+        "sha256": "79df60c9e3e4f3f607cdac70afd7e2eed20253ae82b8a3c072fbf55291f91219"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/msx-bezel.png",
+        "sha256": "1db1b4df2ac8f62ae3bd4c08bf892dee341e23d3508e3a7201d60a05fd0928de"
+      }
+    ]
+  },
+  {
+    "name": "N64 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/n64-bezel.png",
+        "sha256": "0b0227b6ced12aa71f86bf8f81e84aec73aa123b32fb0173bc4f2b37c91c30e0"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/n64-bezel.png",
+        "sha256": "09829a08868283f170a567ba82406aeff359258c851b059d79795b056fcb1c0a"
+      }
+    ]
+  },
+  {
+    "name": "Neo Geo Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/neo-geo-bezel.png",
+        "sha256": "f7c844ef5297fa9d1479487a96ea19fa264b0e3a948d911c543bc50a7a4c0f40"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/neo-geo-bezel.png",
+        "sha256": "add37b99af4ab33d3746b4d22f07ab94c8998ce6378789bfc9806b0e2ad98184"
+      }
+    ]
+  },
+  {
+    "name": "Neo Geo CD Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/neo-geo-cd-bezel.png",
+        "sha256": "96f7414c31e4364f8fe639b1f0b97d5c422b8f14cbc4269826c76bad119f70aa"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/neo-geo-cd-bezel.png",
+        "sha256": "9686cddb5ef6c5d3d245636e80be34e22d65c04533e58505b07215fc27d32d2d"
+      }
+    ]
+  },
+  {
+    "name": "Neo Geo Pocket Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/neo-geo-pocket-bezel.png",
+        "sha256": "da950392be49ba4fe790b305df626d42765bc1af3d5681a868f5519e9e025ff0"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/neo-geo-pocket-bezel.png",
+        "sha256": "281d86787c0b8a51b7c4b2c2cd7209f1a62b25454d8109027c951c2115fc6279"
+      }
+    ]
+  },
+  {
+    "name": "Neo Geo Pocket Color Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/neo-geo-pocket-color-bezel.png",
+        "sha256": "460abc11f021d348dfd34194404954726db997aa7d478c306baabbcdfed0a249"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/neo-geo-pocket-color-bezel.png",
+        "sha256": "7f107ea9b852a92737bf76aef146fc29c1ea3b219aca71c139d5b01a1e3c90a1"
+      }
+    ]
+  },
+  {
+    "name": "NES Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/nes-bezel.png",
+        "sha256": "611129d5c4c10955bed14b6e5a76ca0f58adf5889c6e3a5c90e5a47bb62776af"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/nes-bezel.png",
+        "sha256": "f106fbcb663263310a9c1931668c162d607303b1d9079ccd829e2e4a0734bd04"
+      }
+    ]
+  },
+  {
+    "name": "Odyssey 2 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/odyssey-2-bezel.png",
+        "sha256": "5493a9a4dcee5e9db298bf7b99b5220f154670332b54cb137154272b56975ef8"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/odyssey-2-bezel.png",
+        "sha256": "f1b715f2a09901f6e581688bb256f7608a8466ae19d8c16183a7a4ed9ccb4941"
+      }
+    ]
+  },
+  {
+    "name": "PC Engine Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/pc-engine-bezel.png",
+        "sha256": "a627a81283e0919e3c06511daa4cb900df4884a423db434c54b32a277735f99b"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/pc-engine-bezel.png",
+        "sha256": "afb7708fea1597b57575e14aa5a076712ed1fd4a469f7b9136d106f599585b08"
+      }
+    ]
+  },
+  {
+    "name": "PC Engine CD Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/pc-engine-cd-bezel.png",
+        "sha256": "1920ccfe4fb36996322fdfa64be740b7e76a922097223d4fe8f4d983d7bc6eab"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/pc-engine-cd-bezel.png",
+        "sha256": "55b54c22f605f34b3abda52cf3335cd3c1d8ae64ed23deea298ef881186a90da"
+      }
+    ]
+  },
+  {
+    "name": "PC-FX Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/pc-fx-bezel.png",
+        "sha256": "71c0e904c53d92da687b38a47e4b4a9cbd88bf30684df4fd0235ee762fa51d7a"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/pc-fx-bezel.png",
+        "sha256": "72427fb60561718a46451d937a856865c85952e5c2f1ab5da87b5d327c108b6b"
+      }
+    ]
+  },
+  {
+    "name": "PICO-8 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/pico-8-bezel.png",
+        "sha256": "b5737dfbf0e7840f3e9550e113bc72392eb1095b7171415b53a1536109a45524"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/pico-8-bezel.png",
+        "sha256": "34a51b307b04d1ae6f2451c290e92243767bccbe45d5b0d3afb17c4208f298bb"
+      }
+    ]
+  },
+  {
+    "name": "PlayStation Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/playstation-bezel.png",
+        "sha256": "9ee702a5c269f6582d0eb09d76e09e1b8676aa7948e1e976ec24c4cb2623e3fc"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/playstation-bezel.png",
+        "sha256": "f8d9bc81ddd0a5ecc1823d6b98e3c30c065880a5a12b7262e8770131d51efd98"
+      }
+    ]
+  },
+  {
+    "name": "Pokemon Mini Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/pokemon-mini-bezel.png",
+        "sha256": "0e2ea862c5cdce792f330bc24e5f1f6ed3256ec220f7f1cb4a5fb5136419f5f6"
+      }
+    ]
+  },
+  {
+    "name": "PSP Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/psp-bezel.png",
+        "sha256": "6d458b7ca30936bc0bef865a2554eda3045a56f89bbafcbf1c8bf234625068cd",
+        "viewport": [0, -37]
+      }
+    ]
+  },
+  {
+    "name": "Retro Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/retro-bezel.png",
+        "sha256": "99b20031a44fb665919b5572e5f6696f26d21c7a2a7dec30fa272fb4dbca828e"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/retro-bezel.png",
+        "sha256": "36e78e60ac52ad05b2c6e2fe88ec4e0f5767117022ca6c64dadb695fb4486a3d"
+      }
+    ]
+  },
+  {
+    "name": "Saturn Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/saturn-bezel.png",
+        "sha256": "96e19e015125c5d5a457744618b8f7eb59e3c6f7860c3c6ee14e29ee798cb29a"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/saturn-bezel.png",
+        "sha256": "90cd4445370f07ca2e0507b5c8d206a15bc070907c7733db98f2b38003fe74c3"
+      }
+    ]
+  },
+  {
+    "name": "ScummVM Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/scummvm-bezel.png",
+        "sha256": "ad78b5764c3dcec25ed59710b2658ff7233998f25e7534802880e51f41ec6a17"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/scummvm-bezel.png",
+        "sha256": "ee2988e74b18317373e833ec5a4889afb78968cb0f2b2f2df1f47889eb289f76"
+      }
+    ]
+  },
+  {
+    "name": "Sega 32X Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/sega-32x-bezel.png",
+        "sha256": "f9ea36d48634a4801b6c9353828bd8711417254837726c1c0530370e64ceca73"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/sega-32x-bezel.png",
+        "sha256": "9ce9913d8688ddaf65ff47e8da23e674eb0c0fb023fc6ca2897efe9d5612f928"
+      }
+    ]
+  },
+  {
+    "name": "SG-1000 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/sg-1000-bezel.png",
+        "sha256": "ca948cf469eb904c35780f9a4f6bd5c0fd223c6f146872d2cf33009883129169"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/sg-1000-bezel.png",
+        "sha256": "00de141dedf33a4fd3b423f5e31d5e8265328ef9a668291b67ca625cc9a94543"
+      }
+    ]
+  },
+  {
     "name": "Slot Mask",
     "author": "MustardOS",
     "version": "1",
@@ -296,6 +1030,23 @@
         "resolution": "1920x1080",
         "url": "https://raw.githubusercontent.com/MustardOS/extra/refs/heads/main/overlay/1920x1080/slot-mask.png",
         "sha256": "674d4842bebdb6e8587669d68790fc12efaf14733d2524d0c3aaf68be9d2ac54"
+      }
+    ]
+  },
+  {
+    "name": "SNES Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/snes-bezel.png",
+        "sha256": "da9df12d44192933e8a4ae030836faab63560a3dae47b6032a223f9c2b093b07"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/snes-bezel.png",
+        "sha256": "5c4d056f69e006b1d60b67b811e909765c13b265a8143d0ba78fb2f65a03e21a"
       }
     ]
   },
@@ -387,6 +1138,108 @@
         "resolution": "1280x720",
         "url": "https://raw.githubusercontent.com/bgelmini/bagel-mini-shaders/refs/heads/main/overlays/1280x720/simple-scanlines.png",
         "sha256": "1b0fb8d0110c0fd92a6e618f1cbb95cc8c3e9751df441a28ff3ebe796ab5c2c0"
+      }
+    ]
+  },
+  {
+    "name": "Super Famicom Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/super-famicom-bezel.png",
+        "sha256": "a1693b5599ad0dc2c47c2605c1638a8bd0cb0cf221bdfcfaf486b7f1695e1691"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/super-famicom-bezel.png",
+        "sha256": "7a139e26fe69ff8396572f13fa3b9c65daa669f3de4f52ab07ff63ba5b950443"
+      }
+    ]
+  },
+  {
+    "name": "SuperGrafx Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/supergrafx-bezel.png",
+        "sha256": "d913d3d1964ce55cac16aba1e1a3989f254c00fbcbb769f1dcc998efbbcbcb11"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/supergrafx-bezel.png",
+        "sha256": "aa3f3e7a79156701dc4167167efcc34e57c93e22385605219346fa16f05b4d5b"
+      }
+    ]
+  },
+  {
+    "name": "Virtual Boy Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/virtual-boy-bezel.png",
+        "sha256": "5574c317bf954f2568ac955ee8823160366c1075fc46b242f5ecff954849362a"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/virtual-boy-bezel.png",
+        "sha256": "f25ddb526e113a25baa8b735f3e3f3affc94b3b984773d09822ba8f0544d8332"
+      }
+    ]
+  },
+  {
+    "name": "WonderSwan Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/wonderswan-bezel.png",
+        "sha256": "d2c4219e00b554f21e8711ff49a60da7391e721c49e7efe8642c63be2ae7cb95"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/wonderswan-bezel.png",
+        "sha256": "9f32eea0bbac8549e2f52eecf61de4cd2b0f68f9fb272f11127f1341837d1ff7"
+      }
+    ]
+  },
+  {
+    "name": "WonderSwan Color Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/wonderswan-color-bezel.png",
+        "sha256": "1b8d209a6ca781e42d37f7388066c5c9c5c5eb5106f5eef1ca171e3a3f4f3d90"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/wonderswan-color-bezel.png",
+        "sha256": "f399c0450f36fd75d7187f0ec3b0034fd4216c0cfe56e3d88d8061b73b93d622"
+      }
+    ]
+  },
+  {
+    "name": "ZX Spectrum Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/zx-spectrum-bezel.png",
+        "sha256": "961cab9f544b5eb60ddbc320bf97f9f08bd4f250f8a4098d184c0d56553b1578"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/zx-spectrum-bezel.png",
+        "sha256": "e4575ed2956f119fcf917b857a487bb0b4b41df2c31c4df0d376002798965510"
       }
     ]
   }
