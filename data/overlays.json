@@ -37,6 +37,40 @@
     ]
   },
   {
+    "name": "Arcade Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/720x480/arcade-bezel.png",
+        "sha256": "8261f3a4c8e0b2d67e0487f1d48166d3b5bc079e572e2bb68b54717d617a5d4c"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/1280x720/arcade-bezel.png",
+        "sha256": "a47ba75c48310b1fe4be6157196bd74284f5ccc9d5263bd6cb2b1b49de8b9947"
+      }
+    ]
+  },
+  {
+    "name": "Arcade Vertical Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/720x480/arcade-vertical-bezel.png",
+        "sha256": "66234b834629baeaa56a191d54889a3a9f1fa475b609af72eb8626b417c80bff"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/1280x720/arcade-vertical-bezel.png",
+        "sha256": "d1422271de9a50a301625de2b74fc4e30236571136f13fdee2298c44fc07d64f"
+      }
+    ]
+  },
+  {
     "name": "CRT Bezel",
     "author": "MustardOS",
     "version": "1",
@@ -263,6 +297,59 @@
     ]
   },
   {
+    "name": "Mega Drive Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/720x480/mega-drive-bezel.png",
+        "sha256": "97e31b8c22e5ca62fff2f926493d4c1f654395c1ee1b373a3dc8b2e5ada8185c"
+      }
+    ]
+  },
+  {
+    "name": "N64 Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/720x480/n64-bezel.png",
+        "sha256": "0b0227b6ced12aa71f86bf8f81e84aec73aa123b32fb0173bc4f2b37c91c30e0"
+      }
+    ]
+  },
+  {
+    "name": "NES Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/720x480/nes-bezel.png",
+        "sha256": "611129d5c4c10955bed14b6e5a76ca0f58adf5889c6e3a5c90e5a47bb62776af"
+      }
+    ]
+  },
+  {
+    "name": "Retro Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/720x480/retro-bezel.png",
+        "sha256": "99b20031a44fb665919b5572e5f6696f26d21c7a2a7dec30fa272fb4dbca828e"
+      },
+      {
+        "resolution": "1280x720",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/1280x720/retro-bezel.png",
+        "sha256": "36e78e60ac52ad05b2c6e2fe88ec4e0f5767117022ca6c64dadb695fb4486a3d"
+      }
+    ]
+  },
+  {
     "name": "Slot Mask",
     "author": "MustardOS",
     "version": "1",
@@ -296,6 +383,18 @@
         "resolution": "1920x1080",
         "url": "https://raw.githubusercontent.com/MustardOS/extra/refs/heads/main/overlay/1920x1080/slot-mask.png",
         "sha256": "674d4842bebdb6e8587669d68790fc12efaf14733d2524d0c3aaf68be9d2ac54"
+      }
+    ]
+  },
+  {
+    "name": "SNES Bezel",
+    "author": "leanwarrior",
+    "version": "1",
+    "images": [
+      {
+        "resolution": "720x480",
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v1/720x480/snes-bezel.png",
+        "sha256": "da9df12d44192933e8a4ae030836faab63560a3dae47b6032a223f9c2b093b07"
       }
     ]
   },
