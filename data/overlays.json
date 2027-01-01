@@ -385,46 +385,46 @@
   {
     "name": "Game Boy Advance Bezel",
     "author": "leanwarrior",
-    "version": "1",
+    "version": "2",
     "images": [
       {
         "resolution": "1280x720",
-        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/game-boy-advance-bezel.png",
-        "sha256": "e8fec7eaabb93c35e1d1bb1e730c80c6b096e83e1903cbf51204f14fc9a4d060"
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v3/1280x720/game-boy-advance-bezel.png",
+        "sha256": "04e5d1ba01ace7606ddf3dc4d550406827ef94c88fff811d18513d16ae641c8f"
       }
     ]
   },
   {
     "name": "Game Boy Bezel",
     "author": "leanwarrior",
-    "version": "1",
+    "version": "2",
     "images": [
       {
         "resolution": "720x480",
-        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/game-boy-bezel.png",
-        "sha256": "eb0ee891671c84c84abe5f383a19cc1490a3135475a110c5b44f2d7f9355d5c6"
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v3/720x480/game-boy-bezel.png",
+        "sha256": "e6b3d15d59541c977b1cf979ff7d7d39c891b909849483b480ccfd120c9c89e6"
       },
       {
         "resolution": "1280x720",
-        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/game-boy-bezel.png",
-        "sha256": "8bade599a3f76c121073ff0e0a079067f99494ce4faab74fbec1924ef836e39a"
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v3/1280x720/game-boy-bezel.png",
+        "sha256": "1eb04a79030830195c5408fde36e5e1403bd42038a96cb1d20a4f2e6fea374b9"
       }
     ]
   },
   {
     "name": "Game Boy Color Bezel",
     "author": "leanwarrior",
-    "version": "1",
+    "version": "2",
     "images": [
       {
         "resolution": "720x480",
-        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/720x480/game-boy-color-bezel.png",
-        "sha256": "793ffd8219565f4f3689d46b3498490893bbefe46a9408382c76ee89b01ff54b"
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v3/720x480/game-boy-color-bezel.png",
+        "sha256": "62ce2d1e51c096debd9ad0c55ed9f33858529d24ab41d87622a826a2661d3174"
       },
       {
         "resolution": "1280x720",
-        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v2/1280x720/game-boy-color-bezel.png",
-        "sha256": "82b5b001fd098f3f02a311b51ed58e1e1aa3e39d16da66a87b6c1dcd08f16c44"
+        "url": "https://raw.githubusercontent.com/alemoraninstitucional-debug/muos-bezels/v3/1280x720/game-boy-color-bezel.png",
+        "sha256": "4f047e6cde6d1cc70eaa22b95f4414313411dc719a6498456798ab9acc344441"
       }
     ]
   },
